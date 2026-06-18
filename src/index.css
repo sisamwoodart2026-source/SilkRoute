@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #FAF6E6;
+  --color-gold-100: #F3EBBF;
+  --color-gold-200: #E9DB8B;
+  --color-gold-300: #DEC75F;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #B7932B;
+  --color-gold-600: #937320;
+  --color-gold-700: #705517;
+  --color-gold-800: #4E3A0E;
+  --color-gold-900: #332407;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  body {
+    background-color: #111111;
+    color: #F8F6F0;
+    overflow-x: hidden;
+  }
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(45, 45, 45, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(45, 45, 45, 0.6);
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8), 0 0 20px 0 rgba(212, 175, 55, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Elegant dashed gold menu board dividers matching the design specification */
+.elegant-dashed-divider {
+  border-bottom: 1px dashed rgba(212, 175, 55, 0.25);
+  padding-bottom: 8px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FAF6E6 0%, #E9DB8B 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D2D2D;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

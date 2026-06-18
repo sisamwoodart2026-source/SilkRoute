@@ -1,0 +1,6 @@
+{
+  "name": "Silk Route Diner",
+  "description": "World-class premium restaurant and corporate catering services in Hinjewadi Phase 3, Pune, India. Fresh daily breakfast, lunch, dinner & luxury events.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
